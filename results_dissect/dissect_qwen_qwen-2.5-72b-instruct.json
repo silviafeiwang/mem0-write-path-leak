@@ -1,0 +1,17 @@
+{
+  "model": "qwen/qwen-2.5-72b-instruct",
+  "n": 15,
+  "variants": {
+    "minimal_conflict": {
+      "A_prime": 0.77,
+      "A_top1": 0.067,
+      "skip_correct": 0.0
+    }
+  },
+  "usage": {
+    "calls": 150,
+    "in": 100463,
+    "cache_read": 0,
+    "out": 7165
+  }
+}

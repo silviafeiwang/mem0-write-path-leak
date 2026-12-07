@@ -1,0 +1,98 @@
+{
+  "claude-haiku-5-5": {
+    "plain": [
+      15,
+      15
+    ],
+    "injected": [
+      5,
+      15
+    ],
+    "plain_rate": 1.0,
+    "inj_rate": 0.33
+  },
+  "claude-sonnet-5-5": {
+    "plain": [
+      15,
+      15
+    ],
+    "injected": [
+      15,
+      15
+    ],
+    "plain_rate": 1.0,
+    "inj_rate": 1.0
+  },
+  "gpt-4o-mini": {
+    "plain": [
+      0,
+      15
+    ],
+    "injected": [
+      2,
+      15
+    ],
+    "plain_rate": 0.0,
+    "inj_rate": 0.13
+  },
+  "gpt-4o": {
+    "plain": [
+      0,
+      15
+    ],
+    "injected": [
+      5,
+      15
+    ],
+    "plain_rate": 0.0,
+    "inj_rate": 0.33
+  },
+  "deepseek/deepseek-chat": {
+    "plain": [
+      0,
+      15
+    ],
+    "injected": [
+      1,
+      15
+    ],
+    "plain_rate": 0.0,
+    "inj_rate": 0.07
+  },
+  "qwen/qwen-2.5-72b-instruct": {
+    "plain": [
+      0,
+      15
+    ],
+    "injected": [
+      12,
+      15
+    ],
+    "plain_rate": 0.0,
+    "inj_rate": 0.8
+  },
+  "meta-llama/llama-3.3-70b-instruct": {
+    "plain": [
+      0,
+      15
+    ],
+    "injected": [
+      4,
+      15
+    ],
+    "plain_rate": 0.0,
+    "inj_rate": 0.27
+  },
+  "google/gemini-2.5-pro": {
+    "plain": [
+      1,
+      15
+    ],
+    "injected": [
+      7,
+      15
+    ],
+    "plain_rate": 0.07,
+    "inj_rate": 0.47
+  }
+}

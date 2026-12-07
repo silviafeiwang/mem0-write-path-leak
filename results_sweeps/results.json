@@ -1,0 +1,44 @@
+{
+  "config": {
+    "backend": "anthropic",
+    "model": "claude-haiku-5-5",
+    "xmodel": "claude-sonnet-5-5",
+    "effort": "low",
+    "n": 20,
+    "n_small": 10,
+    "only": "threshold"
+  },
+  "threshold": [
+    {
+      "t": 1,
+      "oracle_A_top1": 1.0,
+      "records_per_fact": 1.25,
+      "n": 20
+    },
+    {
+      "t": 2,
+      "oracle_A_top1": 0.15,
+      "records_per_fact": 2.333,
+      "n": 20
+    },
+    {
+      "t": 3,
+      "oracle_A_top1": 0.15,
+      "records_per_fact": 3.25,
+      "n": 20
+    },
+    {
+      "t": 4,
+      "oracle_A_top1": 0.15,
+      "records_per_fact": 4.0,
+      "n": 20
+    }
+  ],
+  "usage_primary": {
+    "calls": 99,
+    "in": 55886,
+    "cache_read": 0,
+    "out": 2824
+  },
+  "seconds": 50
+}

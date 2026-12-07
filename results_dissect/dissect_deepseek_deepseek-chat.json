@@ -1,0 +1,17 @@
+{
+  "model": "deepseek/deepseek-chat",
+  "n": 15,
+  "variants": {
+    "minimal_conflict": {
+      "A_prime": 0.844,
+      "A_top1": 0.733,
+      "skip_correct": 0.733
+    }
+  },
+  "usage": {
+    "calls": 150,
+    "in": 90461,
+    "cache_read": 32832,
+    "out": 7218
+  }
+}

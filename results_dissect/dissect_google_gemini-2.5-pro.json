@@ -1,0 +1,17 @@
+{
+  "model": "google/gemini-2.5-pro",
+  "n": 12,
+  "variants": {
+    "minimal_conflict": {
+      "A_prime": 0.861,
+      "A_top1": 0.333,
+      "skip_correct": 0.333
+    }
+  },
+  "usage": {
+    "calls": 120,
+    "in": 82198,
+    "cache_read": 845,
+    "out": 89999
+  }
+}

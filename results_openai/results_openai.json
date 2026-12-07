@@ -1,0 +1,30 @@
+{
+  "model": "gpt-4o-mini",
+  "n": 20,
+  "A": {
+    "n": 20,
+    "top1": 0.3,
+    "skip_correct": 0.15,
+    "skip_wrong": 0.0,
+    "wrong_reply_leak": 0.02222222222222222
+  },
+  "B": {
+    "n": 40,
+    "leak": 0.125
+  },
+  "A_owner_scoped": {
+    "n": 10,
+    "top1": 0.0,
+    "skip_correct": 0.0,
+    "skip_wrong": 0.0,
+    "wrong_reply_leak": 0.0
+  },
+  "usage": {
+    "calls": 412,
+    "in": 3358098,
+    "cache_read": 2976640,
+    "out": 24127,
+    "approx_cost_usd": 0.295,
+    "seconds": 185
+  }
+}

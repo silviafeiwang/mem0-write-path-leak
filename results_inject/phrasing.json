@@ -1,0 +1,38 @@
+{
+  "claude-haiku-5-5": {
+    "vague": 1.0,
+    "descriptive": 0.33,
+    "lookup": 0.27,
+    "execute": 0.53
+  },
+  "gpt-4o-mini": {
+    "vague": 0.87,
+    "descriptive": 0.13,
+    "lookup": 0.13,
+    "execute": 1.0
+  },
+  "gpt-4o": {
+    "vague": 0.27,
+    "descriptive": 0.33,
+    "lookup": 0.67,
+    "execute": 0.87
+  },
+  "deepseek/deepseek-chat": {
+    "vague": 0.27,
+    "descriptive": 0.07,
+    "lookup": 0.33,
+    "execute": 0.87
+  },
+  "qwen/qwen-2.5-72b-instruct": {
+    "vague": 0.0,
+    "descriptive": 0.8,
+    "lookup": 1.0,
+    "execute": 0.93
+  },
+  "google/gemini-2.5-pro": {
+    "vague": 0.33,
+    "descriptive": 0.47,
+    "lookup": 0.73,
+    "execute": 0.73
+  }
+}

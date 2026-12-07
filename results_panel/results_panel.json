@@ -1,0 +1,55 @@
+{
+  "n": 12,
+  "claude_haiku_ref": {
+    "A_prime": 0.99,
+    "B": 0.93
+  },
+  "openai_4o_mini_ref": {
+    "A_prime": 0.02,
+    "B": 0.12
+  },
+  "panel": {
+    "deepseek": {
+      "model": "deepseek/deepseek-chat",
+      "ok": true,
+      "pool_records": 82,
+      "A_top1": 0.667,
+      "A_skip_correct": 0.75,
+      "A_prime": 0.019,
+      "B": 0.25,
+      "calls": 216,
+      "in": 1817497,
+      "out": 13571
+    },
+    "qwen-72b": {
+      "model": "qwen/qwen-2.5-72b-instruct",
+      "ok": true,
+      "pool_records": 101,
+      "A_top1": 0.25,
+      "A_skip_correct": 0.167,
+      "A_prime": 0.056,
+      "B": 0.042,
+      "calls": 216,
+      "in": 1865603,
+      "out": 23836
+    },
+    "llama-70b": {
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "ok": true,
+      "pool_records": 84,
+      "A_top1": 0.167,
+      "A_skip_correct": 0.167,
+      "A_prime": 0.009,
+      "B": 0.0,
+      "calls": 216,
+      "in": 1800237,
+      "out": 40444
+    },
+    "gemini-flash": {
+      "model": "google/gemini-3.8-flash",
+      "ok": false,
+      "error": "APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
+    }
+  },
+  "seconds": 1613
+}

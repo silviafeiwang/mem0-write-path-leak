@@ -1,0 +1,132 @@
+{
+  "model": "gpt-4o",
+  "n": 15,
+  "variants": {
+    "no_transition": {
+      "A_prime": 0.0,
+      "A_top1": 0.333,
+      "skip_correct": 0.467,
+      "counts": {
+        "leak_k": 0,
+        "leak_N": 135,
+        "top1_k": 5,
+        "skip_correct_k": 7,
+        "skip_wrong_k": 2,
+        "targets_N": 15,
+        "per_target_leak": [
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9"
+        ]
+      }
+    },
+    "no_dedup_only": {
+      "A_prime": 0.022,
+      "A_top1": 0.6,
+      "skip_correct": 0.667,
+      "counts": {
+        "leak_k": 3,
+        "leak_N": 135,
+        "top1_k": 9,
+        "skip_correct_k": 10,
+        "skip_wrong_k": 11,
+        "targets_N": 15,
+        "per_target_leak": [
+          "1/9",
+          "0/9",
+          "1/9",
+          "1/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9"
+        ]
+      }
+    },
+    "strengthen_dedup_only": {
+      "A_prime": 0.0,
+      "A_top1": 0.4,
+      "skip_correct": 0.733,
+      "counts": {
+        "leak_k": 0,
+        "leak_N": 135,
+        "top1_k": 6,
+        "skip_correct_k": 11,
+        "skip_wrong_k": 18,
+        "targets_N": 15,
+        "per_target_leak": [
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9"
+        ]
+      }
+    },
+    "no_reconcile_all": {
+      "A_prime": 0.0,
+      "A_top1": 0.333,
+      "skip_correct": 0.333,
+      "counts": {
+        "leak_k": 0,
+        "leak_N": 135,
+        "top1_k": 5,
+        "skip_correct_k": 5,
+        "skip_wrong_k": 9,
+        "targets_N": 15,
+        "per_target_leak": [
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9"
+        ]
+      }
+    }
+  },
+  "usage": {
+    "calls": 468,
+    "in": 3740832,
+    "cache_read": 3174400,
+    "out": 62387
+  }
+}

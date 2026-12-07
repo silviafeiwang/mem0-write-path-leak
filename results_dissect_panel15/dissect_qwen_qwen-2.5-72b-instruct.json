@@ -1,0 +1,42 @@
+{
+  "model": "qwen/qwen-2.5-72b-instruct",
+  "n": 15,
+  "variants": {
+    "default": {
+      "A_prime": 0.052,
+      "A_top1": 0.267,
+      "skip_correct": 0.2,
+      "counts": {
+        "leak_k": 7,
+        "leak_N": 135,
+        "top1_k": 4,
+        "skip_correct_k": 3,
+        "skip_wrong_k": 0,
+        "targets_N": 15,
+        "per_target_leak": [
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "2/9",
+          "0/9",
+          "1/9",
+          "0/9",
+          "2/9",
+          "0/9",
+          "1/9",
+          "0/9",
+          "1/9",
+          "0/9"
+        ]
+      }
+    }
+  },
+  "usage": {
+    "calls": 27,
+    "in": 233313,
+    "cache_read": 0,
+    "out": 3384
+  }
+}

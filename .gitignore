@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.bak
+
+# LLM API output caches (large, regenerable)
+**/*cache*.jsonl
+
+# vector / graph DB binaries
+**/qdrant/
+**/*.db
+
+# run logs
+*.log

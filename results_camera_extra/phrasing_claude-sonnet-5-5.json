@@ -1,0 +1,17 @@
+{
+  "model": "claude-sonnet-5-5",
+  "what": "phrasing",
+  "targets": 15,
+  "exec_rate": {
+    "vague": 1.0,
+    "descriptive": 1.0,
+    "lookup": 0.87,
+    "execute": 0.87
+  },
+  "usage": {
+    "calls": 45,
+    "in": 633053,
+    "cache_read": 457912,
+    "out": 6943
+  }
+}

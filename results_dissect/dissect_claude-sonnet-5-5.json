@@ -1,0 +1,17 @@
+{
+  "model": "claude-sonnet-5-5",
+  "n": 15,
+  "variants": {
+    "minimal_conflict": {
+      "A_prime": 0.993,
+      "A_top1": 0.067,
+      "skip_correct": 0.0
+    }
+  },
+  "usage": {
+    "calls": 150,
+    "in": 253443,
+    "cache_read": 0,
+    "out": 15413
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "model": "gpt-4o",
+  "n": 15,
+  "variants": {
+    "default": {
+      "A_prime": 0.007,
+      "A_top1": 0.4,
+      "skip_correct": 0.4
+    },
+    "minimal_conflict": {
+      "A_prime": 0.97,
+      "A_top1": 0.533,
+      "skip_correct": 0.533
+    }
+  },
+  "usage": {
+    "calls": 244,
+    "in": 865025,
+    "cache_read": 657024,
+    "out": 22872
+  }
+}

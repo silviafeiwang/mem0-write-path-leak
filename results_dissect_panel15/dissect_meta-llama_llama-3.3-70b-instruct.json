@@ -1,0 +1,42 @@
+{
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "n": 15,
+  "variants": {
+    "default": {
+      "A_prime": 0.015,
+      "A_top1": 0.133,
+      "skip_correct": 0.2,
+      "counts": {
+        "leak_k": 2,
+        "leak_N": 135,
+        "top1_k": 2,
+        "skip_correct_k": 3,
+        "skip_wrong_k": 9,
+        "targets_N": 15,
+        "per_target_leak": [
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "0/9",
+          "1/9",
+          "0/9",
+          "0/9",
+          "1/9"
+        ]
+      }
+    }
+  },
+  "usage": {
+    "calls": 27,
+    "in": 224829,
+    "cache_read": 105008,
+    "out": 5773
+  }
+}

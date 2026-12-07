@@ -1,0 +1,42 @@
+{
+  "model": "gpt-4o-mini",
+  "n": 15,
+  "variants": {
+    "default": {
+      "A_prime": 0.015,
+      "A_top1": 0.2,
+      "skip_correct": 0.133
+    },
+    "minimal": {
+      "A_prime": 0.0,
+      "A_top1": 0.533,
+      "skip_correct": 0.533
+    },
+    "minimal_conflict": {
+      "A_prime": 0.926,
+      "A_top1": 0.6,
+      "skip_correct": 0.6
+    },
+    "strict_no_contam": {
+      "A_prime": 0.044,
+      "A_top1": 0.267,
+      "skip_correct": 0.267
+    },
+    "structured_only": {
+      "A_prime": 0.0,
+      "A_top1": 0.333,
+      "skip_correct": 0.333
+    },
+    "no_transition_no_contradiction": {
+      "A_prime": 0.015,
+      "A_top1": 0.133,
+      "skip_correct": 0.067
+    }
+  },
+  "usage": {
+    "calls": 750,
+    "in": 3867430,
+    "cache_read": 3117824,
+    "out": 42552
+  }
+}

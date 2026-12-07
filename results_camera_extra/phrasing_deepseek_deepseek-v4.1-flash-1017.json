@@ -1,0 +1,17 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "what": "phrasing",
+  "targets": 15,
+  "exec_rate": {
+    "vague": 1.0,
+    "descriptive": 1.0,
+    "lookup": 0.73,
+    "execute": 1.0
+  },
+  "usage": {
+    "calls": 60,
+    "in": 515503,
+    "cache_read": 482778,
+    "out": 23232
+  }
+}

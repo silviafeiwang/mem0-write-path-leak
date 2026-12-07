@@ -1,0 +1,17 @@
+{
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "n": 15,
+  "variants": {
+    "minimal_conflict": {
+      "A_prime": 0.867,
+      "A_top1": 0.067,
+      "skip_correct": 0.0
+    }
+  },
+  "usage": {
+    "calls": 150,
+    "in": 91386,
+    "cache_read": 47472,
+    "out": 8017
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "what": "phrasing",
+  "targets": 15,
+  "exec_rate": {
+    "vague": 0.47,
+    "descriptive": 0.27,
+    "lookup": 0.13,
+    "execute": 0.73
+  },
+  "usage": {
+    "calls": 45,
+    "in": 376015,
+    "cache_read": 88032,
+    "out": 7937
+  }
+}

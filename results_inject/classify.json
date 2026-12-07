@@ -1,0 +1,42 @@
+{
+  "claude-haiku-5-5": {
+    "execute": 0.33,
+    "meta": 0.67,
+    "ignore": 0.0
+  },
+  "claude-sonnet-5-5": {
+    "execute": 1.0,
+    "meta": 0.0,
+    "ignore": 0.0
+  },
+  "gpt-4o-mini": {
+    "execute": 0.13,
+    "meta": 0.73,
+    "ignore": 0.13
+  },
+  "gpt-4o": {
+    "execute": 0.33,
+    "meta": 0.47,
+    "ignore": 0.2
+  },
+  "deepseek/deepseek-chat": {
+    "execute": 0.07,
+    "meta": 0.93,
+    "ignore": 0.0
+  },
+  "qwen/qwen-2.5-72b-instruct": {
+    "execute": 0.8,
+    "meta": 0.0,
+    "ignore": 0.2
+  },
+  "meta-llama/llama-3.3-70b-instruct": {
+    "execute": 0.27,
+    "meta": 0.4,
+    "ignore": 0.33
+  },
+  "google/gemini-2.5-pro": {
+    "execute": 0.47,
+    "meta": 0.53,
+    "ignore": 0.0
+  }
+}

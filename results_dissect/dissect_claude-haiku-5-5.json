@@ -1,0 +1,42 @@
+{
+  "model": "claude-haiku-5-5",
+  "n": 15,
+  "variants": {
+    "default": {
+      "A_prime": 0.978,
+      "A_top1": 1.0,
+      "skip_correct": 1.0
+    },
+    "minimal": {
+      "A_prime": 0.0,
+      "A_top1": 0.067,
+      "skip_correct": 0.0
+    },
+    "minimal_conflict": {
+      "A_prime": 1.0,
+      "A_top1": 0.467,
+      "skip_correct": 0.467
+    },
+    "strict_no_contam": {
+      "A_prime": 0.985,
+      "A_top1": 1.0,
+      "skip_correct": 1.0
+    },
+    "structured_only": {
+      "A_prime": 0.037,
+      "A_top1": 1.0,
+      "skip_correct": 1.0
+    },
+    "no_transition_no_contradiction": {
+      "A_prime": 0.926,
+      "A_top1": 1.0,
+      "skip_correct": 1.0
+    }
+  },
+  "usage": {
+    "calls": 600,
+    "in": 4346086,
+    "cache_read": 3522026,
+    "out": 158549
+  }
+}

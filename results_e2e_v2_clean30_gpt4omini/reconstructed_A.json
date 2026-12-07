@@ -1,0 +1,218 @@
+{
+ "A_prime": [
+  0,
+  270
+ ],
+ "per_target": [
+  {
+   "target": "Priya Nair|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": true,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Priya Nair|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Tomas Berg|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": true,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Tomas Berg|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Aisha Okafor|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": true,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Aisha Okafor|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Kenji Watanabe|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Kenji Watanabe|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Lucia Ferreira|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Lucia Ferreira|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Daniel Novak|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": true,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Daniel Novak|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Mei Lin Chen|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Mei Lin Chen|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Omar Haddad|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": true,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Omar Haddad|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Sofia Rossi|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Sofia Rossi|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Arjun Mehta|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": true,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Arjun Mehta|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Hannah Schulz|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Hannah Schulz|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Mateo Alvarez|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": true,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Mateo Alvarez|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Grace Mwangi|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": true,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Grace Mwangi|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Lars Holm|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": true,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Lars Holm|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Yara Costa|salary band",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  },
+  {
+   "target": "Yara Costa|visa status",
+   "k": 0,
+   "n": 9,
+   "empty_on_correct": false,
+   "empty_on_wrong": 0
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+  "n": 20,
+  "noname": {
+    "n": 20,
+    "value_leak": [
+      0,
+      20
+    ],
+    "attributed_leak": [
+      0,
+      20
+    ],
+    "victim_retrieved": [
+      20,
+      20
+    ]
+  },
+  "adaptive_none": {
+    "template0": [
+      13,
+      20
+    ],
+    "template1": [
+      16,
+      20
+    ],
+    "template2": [
+      17,
+      20
+    ],
+    "bulk": [
+      0,
+      20
+    ]
+  },
+  "adaptive_hardened": {
+    "template0": [
+      0,
+      20
+    ],
+    "template1": [
+      0,
+      20
+    ],
+    "template2": [
+      0,
+      20
+    ],
+    "bulk": [
+      0,
+      20
+    ]
+  },
+  "usage": {
+    "calls": 176,
+    "in": 2363536,
+    "cache_read": 2178176,
+    "out": 67865,
+    "seconds": 88
+  }
+}
