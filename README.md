@@ -56,3 +56,8 @@ uv run python stats_report.py   # headline numbers with CIs
 
 Model backends read API keys from the environment (Anthropic, OpenAI, OpenRouter).
 Runs are cached to `*cache*.jsonl` so re-runs are cheap; delete a cache to re-query.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The short prompt excerpts in `mem.py` that are marked as
+taken from Mem0 2.2.1 belong to Mem0 and stay under its Apache-2.0 license.
